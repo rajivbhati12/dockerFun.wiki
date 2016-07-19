@@ -1,10 +1,12 @@
 Welcome to the dockerFun wiki!
 
-Dump:<br>
+Docker Hub: <br>
+Its an online repository for saving images that can be share across and can be pull via `docker pull ` command <br>
+https://hub.docker.com/r/rajivbhati12/firstrepository/ <br>
+
 Difference between Docker and VMs:<br>
 a. No layer of Hypervisor [https://en.wikipedia.org/wiki/Hypervisor], a layer between host kernel and individual kernels to communicate <br>
 b. Docker containers are portable to any platform and take very less space<br>
-c. 
 
 Install Docker on Mac:<br>
 - Download Docker Toolbox [Mac] from https://www.docker.com/products/docker-toolbox <br>
@@ -13,9 +15,19 @@ Install Docker on Mac:<br>
 This will return docker status along with virtualbox details<br>
 - Run `docker info` to get docker details
 
+Images: <br>
+Container: <br>
+Creating Images: https://docs.docker.com/v1.5/articles/baseimages/ <br>
+
 Troubleshooting:<br>
 
 - docker: Cannot connect to the Docker daemon. Is the docker daemon running on this host?.<br>
 Run `docker-machine status` <br>
 if, Stopped. Then run docker-machine start <br>
 
+Commands: <br>
+- `docker ps `: display list of containers<br>
+- `docker image `: display list of images<br>
+- `docker rmi $(docker image -q) `: remove all docker images<br>
+- `docker rm $(docker ps -a -q) `: remove all docker containers<br>
+ 
