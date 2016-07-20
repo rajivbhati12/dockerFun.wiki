@@ -21,15 +21,15 @@ https://docs.docker.com/v1.5/articles/baseimages/ <br>
 - Docker Hub: Its an online repository for saving images that can be share across and can be pull via `docker pull ` command <br>
 https://hub.docker.com/r/rajivbhati12/firstrepository/ <br>
 
-Troubleshooting:<br>
-
-- docker: Cannot connect to the Docker daemon. Is the docker daemon running on this host?.<br>
-Run `docker-machine status` <br>
-if, Stopped. Then run docker-machine start <br>
-
 Commands: <br>
 - `docker ps `: display list of containers<br>
 - `docker image `: display list of images<br>
 - `docker rmi $(docker image -q) `: remove all docker images<br>
 - `docker rm $(docker ps -a -q) `: remove all docker containers<br>
+
+Troubleshooting:<br>
+
+- docker: Cannot connect to the Docker daemon. Is the docker daemon running on this host?.<br>
+Run `docker-machine status` <br>
+if, Stopped. Then run docker-machine start <br>
  
