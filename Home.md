@@ -22,10 +22,18 @@ https://docs.docker.com/v1.5/articles/baseimages/ <br>
 https://hub.docker.com/r/rajivbhati12/firstrepository/ <br>
 
 Commands: <br>
-- `docker ps `: display list of containers<br>
+- `docker ps -a`: display list of containers; `-a ` to include stopped containers<br>
 - `docker image `: display list of images<br>
 - `docker rmi $(docker image -q) `: remove all docker images<br>
 - `docker rm $(docker ps -a -q) `: remove all docker containers<br>
+- `docker run <image> `: Create new container and start image in that container; if image not found locally then will download it from hub to proceed
+- `docker start <name|id> `: Start one or more stopped container
+- `docker stop <name|id> `: Stop one or more running container
+- `docker login `: To login to docker hub
+- `docker logout `: To logout from docker hub
+- `docker-machine ip `: Get ip address of machine where docker is running <default machine>
+
+
 
 Troubleshooting:<br>
 
