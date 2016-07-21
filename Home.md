@@ -33,7 +33,17 @@ Commands: <br>
 - `docker logout `: To logout from docker hub
 - `docker-machine ip `: Get ip address of machine where docker is running <default machine>
 
+Fun Part:<br>
+Start hello world web app in docker machine <br>
+- Get connected to docker hub
+- Run `tutum/hello-world ` container with port as 8081. `docker run --name fun_container -p 8081:80 tutum/hello-world `
+- Launch browser type <docker-machine ip>:8081
 
+So what just happen here:<br>
+a. Connected to hub to get access to all available images<br>
+b. Pull image tutum/hello-world from hub, create new container, initialize container name as fun_container and to access web app outside docker machine connect port 80 of docker machine to local machine port 8081<br>
+c. Access app<br>
+d. Once the container stop so do the web app
 
 Troubleshooting:<br>
 
