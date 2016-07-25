@@ -22,7 +22,7 @@ https://docs.docker.com/v1.5/articles/baseimages/ <br>
 https://hub.docker.com/r/rajivbhati12/firstrepository/ <br>
 
 Commands: <br>
-- `eval "$(docker-machine env default)" `: Connect basic terminal to docker daemon. You can also launch docker via Docker Quick Start Terminal
+- `eval "$(docker-machine env default)" `: Connect basic terminal to docker daemon for executing docker commands. You can also launch docker terminal via Docker Quick Start Terminal
 - `docker ps -a`: display list of containers; `-a ` to include stopped containers<br>
 - `docker image `: display list of images<br>
 - `docker rmi $(docker image -q) `: remove all docker images<br>
