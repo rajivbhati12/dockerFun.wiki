@@ -40,7 +40,7 @@ Case 1: Start hello world web app in docker machine <br>
 - Run `tutum/hello-world ` container on port 8081. Command: `docker run --name fun_container -p 8081:80 tutum/hello-world `
 - Launch browser type `<docker-machine ip>:8081 `
 
-So what just happen here:<br>
+Explaination:<br>
 - Connected to hub to get access to all available images<br>
 - Pull image tutum/hello-world from hub, create new container, initialize container name as fun_container and to access web app outside docker daemon connect port 80 of docker daemon to local machine port 8081. Then Start the container<br>
 - Access app<br>
@@ -49,7 +49,12 @@ So what just happen here:<br>
 Case 2: Run Hello World on busybox <br>
 - Get connected to docker hub
 - Pull `busybox `. Command: `docker pull busybox`
-- Execute: `docker 
+- Execute: `docker run busybox /bin/echo 'hello world' `
+
+Explaination:<br>
+- Connected to hub to get access to all available images<br>
+- Pull image busybox from hub. BusyBox combines tiny versions of many common UNIX utilities into a single small executable https://hub.docker.com/r/_/busybox/
+- Run echo command in busybox
 
 Troubleshooting:<br>
 
