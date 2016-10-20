@@ -24,8 +24,8 @@ https://hub.docker.com/r/rajivbhati12/firstrepository/ <br>
 Commands: <br>
 - `eval "$(docker-machine env default)" `: Connect basic terminal to docker daemon for executing docker commands. You can also launch docker terminal via Docker Quick Start Terminal
 - `docker ps -a`: display list of containers; `-a ` to include stopped containers<br>
-- `docker image `: display list of images<br>
-- `docker rmi $(docker image -q) `: remove all docker images<br>
+- `docker images `: display list of images<br>
+- `docker rmi $(docker images -q) `: remove all docker images<br> Note: images can't be remove before removing containers
 - `docker rm $(docker ps -a -q) `: remove all docker containers<br>
 - `docker run <image> `: Create new container and start image in that container; if image not found locally then will download it from hub to proceed
 - `docker start <name|id> `: Start one or more stopped container
