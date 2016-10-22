@@ -18,8 +18,9 @@ https://docs.docker.com/v1.5/articles/baseimages/ <br>
 
 - Container: A container is a running instance of an image<br>
 
-- Docker Hub: Its an online repository for saving images that can be share across and can be pull via `docker pull ` command <br>
+- Docker Hub: Its an online repository for saving images that can be share across and can be pull via `docker pull ` command like wise can be push via `docker push` command<br>
 https://hub.docker.com/r/rajivbhati12/firstrepository/ <br>
+
 
 Commands: <br>
 - `eval "$(docker-machine env default)" `: Connect basic terminal to docker daemon for executing docker commands. You can also launch docker terminal via Docker Quick Start Terminal
