@@ -40,7 +40,7 @@ Case 1: Start hello world web app in docker machine <br>
 - Run `tutum/hello-world ` container on port 8081. Command: `docker run --name fun_container -p 8081:80 tutum/hello-world `
 - Launch browser type `<docker-machine ip>:8081 `
 
-Explaination:<br>
+Explanation:<br>
 - Connected to hub to get access to all available images<br>
 - Pull image tutum/hello-world from hub, create new container, initialize container name as fun_container and to access web app outside docker daemon connect port 80 of docker daemon to local machine port 8081. Then Start the container<br>
 - Access app<br>
@@ -51,11 +51,20 @@ Case 2: Run Hello World on busybox <br>
 - Pull `busybox `. Command: `docker pull busybox`
 - Execute: `docker run busybox /bin/echo 'hello world' `
 
-Explaination:<br>
+Explanation:<br>
 - Connected to hub to get access to all available images<br>
 - Pull image busybox from hub. BusyBox combines tiny versions of many common UNIX utilities into a single small executable https://hub.docker.com/r/_/busybox/
-- Run echo command in busybox
+- Run echo command in busybox<br>
 
+case 3: Push docker image to hub<br>
+- Get connected to hub<br>
+- Do `commit` on target container <br>
+- Run push command<br>
+
+Explanation:<br>
+- Connect to hub to enable authentication
+- `docker commit <containerid> <userid/expect_image_name>`, this will create an image that can be push to hub <br>
+- 
 Troubleshooting:<br>
 
 - docker: Cannot connect to the Docker daemon. Is the docker daemon running on this host?.<br>
