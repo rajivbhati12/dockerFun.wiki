@@ -65,7 +65,7 @@ case 3: Push docker image to hub<br>
 Explanation:<br>
 - Connect to hub to enable authentication
 - `docker commit <containerid> <userid/expect_image_name>`, this will create an image that can be push to hub <br>
-- 
+
 Troubleshooting:<br>
 
 - docker: Cannot connect to the Docker daemon. Is the docker daemon running on this host?.<br>
