@@ -1,0 +1,5 @@
+Steps:
+      Download:- 
+* https://hub.docker.com/r/selenium/hub/ :- docker pull selenium/hub
+* https://hub.docker.com/r/selenium/node-firefox/  :- docker pull selenium/node-firefox
+* https://hub.docker.com/r/selenium/node-chrome/  :- docker pull selenium/node-chrome
