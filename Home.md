@@ -34,6 +34,7 @@ Commands: <br>
 - `docker login `: To login to docker hub
 - `docker logout `: To logout from docker hub
 - `docker-machine ip `: Get ip address of machine where docker is running <default machine>
+- `docker run -it --rm busybox echo "hello world" `: `--rm ` will auto delete created container once the container is not running, in this case once the print of hello world is done it will delete the container
 
 Fun Part:<br>
 Case 1: Start hello world web app in docker machine <br>
