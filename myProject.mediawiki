@@ -10,7 +10,7 @@ Steps:
 2.	Run 
 
    a.	docker run -d -P --name selenium-hub selenium/hub
-   b.	docker run -d --link selenium-hub:hub selenium/node-firefox
+   b.	docker run -d --name selenium-client-firefox --link selenium-hub:hub selenium/node-firefox
 
 3.	Verify 
 
