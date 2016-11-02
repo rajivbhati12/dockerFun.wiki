@@ -1,0 +1,13 @@
+Steps:
+
+
+1.	Download:- 
+
+   a.	https://hub.docker.com/r/selenium/hub/ :- docker pull selenium/hub
+   b.	https://hub.docker.com/r/selenium/node-firefox/  :- docker pull selenium/node-firefox
+   c.	https://hub.docker.com/r/selenium/node-chrome/  :- docker pull selenium/node-chrome
+
+2.	Run 
+
+   a.	docker run -d -P --name selenium-hub selenium/hub
+   b.	docker run -d --link selenium-hub:hub selenium/node-firefox
