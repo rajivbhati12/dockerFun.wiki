@@ -6,13 +6,22 @@ Steps:
    a.	https://hub.docker.com/r/selenium/hub/ :- docker pull selenium/hub
    b.	https://hub.docker.com/r/selenium/node-firefox/  :- docker pull selenium/node-firefox
    c.	https://hub.docker.com/r/selenium/node-chrome/  :- docker pull selenium/node-chrome
+   d.	https://hub.docker.com/_/jenkins/  :- docker pull jenkins
 
 2.	Run 
 
    a.	docker run -d -P --name selenium-hub selenium/hub
-   b.	docker run -d --name selenium-client-firefox --link selenium-hub:hub selenium/node-firefox
+   b.	docker run -d --name selenium-node-firefox --link selenium-hub:hub selenium/node-firefox
+   c.	docker run -d --name selenium-node-chrome --link selenium-hub:hub selenium/node-chrome
+   d.	docker run -d --name selenium-node-chrome-debug --link selenium-hub:hub selenium/node-chrome-debug
+   e.	docker run --name pari-ka-jenkins -p 8080:8080 -p 50000:50000 jenkins
 
 3.	Verify 
 
-   a.	docker ps -a :- To get the port number of server which is mapped to default port number [4444] of hub; example 0.0.0.0:32768->4444/tcp
-   b.	Launch browser in dev box and navigate to http://<serverIP>:32768/grid/console
+   a.	docker ps -a :- 
+        i.	Server to hub port number can be use to access selenium grid console from network machines; example if 0.0.0.0:32768->4444/tcp; open browser in dev box and navigate to http://<serverIP>:32768/grid/console to view console
+       ii.	Likewise for Jenkins url will be http://<serverIP>:8080/ as port 8080 was specified in run command
+
+4.	Setup 
+
+   a.	Go to http://<serverIP>:8080/ and follow onscreen instructions to setup Jenkins 
