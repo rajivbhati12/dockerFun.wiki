@@ -37,6 +37,7 @@ Commands: <br>
 - `docker run -it --rm busybox echo "hello world" `: `--rm ` will auto delete created container once the container is not running, in this case once the print of hello world is done it will delete the container
 - `docker ps -f "status=exited" `: Get list of all stopped container, `-f ` is to apply filter
 - `docker restart $(docker ps -q -f "status=exited") `: Restart all stopped container
+- `docker exec -it <container id/name> /bin/bash `: Access running container file system
 
 Fun Part:<br>
 Case 1: Start hello world web app in docker machine <br>
