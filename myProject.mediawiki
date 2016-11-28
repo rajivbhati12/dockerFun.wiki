@@ -26,3 +26,4 @@ Steps:
 
    a.	Go to http://<serverIP>:8080/ and follow onscreen instructions to setup Jenkins 
    b.	Install docker build step plugin and restart jenkin -- (jenkinsUrl)/restart
+   c.	Enable Docker for API access 
